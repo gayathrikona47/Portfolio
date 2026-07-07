@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body {
+            background-image: url("https://img.magnific.com/free-photo/sunset-snow-capped-mountains_23-2152014205.jpg?semt=ais_hybrid&w=740&q=80");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: 100%;
+        }
+
+        .form-container{
+            background: #fc4a1a;
+            background: -webkit-linear-gradient(to right, #f7b733, #fc4a1a);
+            background: linear-gradient(to right, #f7b733, #fc4a1a);
+            width: 30%;
+            border-radius: 10px;
+            margin: auto;
+            padding: 20px 30px;
+        }
+
+        .form-title{
+            text-align: center;
+            line-height: 0.5;
+            color: white;
+        }
+
+        .form-field,.form-checkbox{
+            margin: 6px 0px;
+            line-height: 2;
+        }
+
+        .input-field,.drop-down{
+            display: flex;
+            padding: 15px 10px;
+            border-radius: 5px;
+            border: 1px solid white;
+            background-color: white;
+        }
+
+        .input-field input,.drop-down select{
+            flex: 1;
+            border: none;
+            outline: none;
+        }
+
+        .form-container label{
+            color: white;
+        }
+
+        .form-checkbox span{
+            color: #dc1818;
+        }
+
+        .form-btn{
+            background-color: #eba10e;
+            border-radius: 25px;
+            padding: 10px 10px;
+            text-align: center;
+        }
+
+        .form-btn button{
+            font-size: 1.1rem;
+            border: none;
+            background-color: inherit;
+            text-transform: uppercase;
+            color: white;
+        }
+
+        .form-footer{
+            text-align: center;
+            margin: 15px 0px;
+            color: white;
+        }
+
+        .form-footer a{
+            color: #c61313;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+
+<body>
+    <form class="form-container" action="">
+        <div class="form-title">
+            <h2>Create Your Account</h2>
+            <h3>Join us now</h3>
+        </div>
+
+        <div class="form-field">
+            <label for="">Full Name</label>
+            <div class="input-field">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="Enter your full name" name="fullname" required>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="">Email Address</label>
+            <div class="input-field">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" placeholder="Enter your email " name="emailaddress" required>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="">Password</label>
+            <div class="input-field">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="Create a password" name="password" required>
+                <i class="fa-solid fa-eye"></i>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="">Confirm Password</label>
+            <div class="input-field">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="Confirm your password" name="confirm-password" required>
+                <i class="fa-solid fa-eye"></i>
+            </div>
+        </div>
+
+        <div class="form-radio">
+            <label for="">Gender</label>
+
+            <input type="radio" id="gmale" name="gender" />
+            <label for="gmale">Male</label>
+
+            <input type="radio" id="gfemale" name="gender" />
+            <label for="gfemale">Female</label>
+
+            <input type="radio" id="gother" name="gender" />
+            <label for="gother">other</label>
+        </div>
+
+        <div class="form-field">
+            <label for="">Date of Birth</label>
+            <div class="input-field">
+                <input type="date" placeholder="Select your date of birth" name="dob" required>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="">Country</label>
+            <div class="drop-down">
+                <i class="fa-solid fa-globe"></i>
+                <select name="country">
+                    <option value="">Select your country</option>
+                    <option value="">India</option>
+                    <option value="">USA</option>
+                    <option value="">Australia</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-checkbox">
+            <input reqired id="terms" type="checkbox" />
+            <label for="terms">I agree to the <span>Terms of Services</span> and <span>Privacy Policy</span> </label>
+        </div>
+
+        <div class="form-btn">
+            <button>Register Now</button>
+        </div>
+
+        <div class="form-footer">
+            <span>Already have an account?</span>
+            <a href="">Login</a>
+        </div>
+
+    </form>
+</body>
+
+</html>
